@@ -8,3 +8,6 @@ const movies = [
    { title: 'Interstellar', genre: 'Fantascienza' },
    { title: 'Pulp Fiction', genre: 'Thriller' },
  ]
+
+
+ export default movies
